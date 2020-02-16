@@ -2,7 +2,7 @@
 
 # This is an h1 heading, plain
 
-Random paragraph text. Lorem ipsum and all that.
+Random paragraph text. _Lorem ipsum_ and all that.
 
 ## This is an h2 heading, plain
 Razzle dazzle
@@ -11,7 +11,7 @@ Razzle dazzle
 The quick brown fox jumped over the lazy dog.
 
 ## **This is an h2 heading, bolded**
-more lorem ipsum yada yada yada
+more _lorem ipsum_ yada yada yada
 
 And now some code
 
@@ -28,11 +28,11 @@ where
 * b is something else
 * and c is lost in time
 
-
+Let's not forget `inline code`.
 ***
 ### and now an h3 heading, plain
 
-> Now is the time for all good men to come to the aid of their party.
+> Quote: Now is the time for all good men to come to the aid of their party.
 
 Wicked.
 ***
@@ -40,5 +40,8 @@ Wicked.
 
 And an ordered list just for good measure
 1. topic one
+    1. subtopic one-a
+    1. subtopic one-b
 1. topic two
 1. topic three
+    1. subtopic three-a
