@@ -1,5 +1,4 @@
 # Sidebar
-***
 * Introduction
     * One
         * Two
